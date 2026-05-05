@@ -1,0 +1,12 @@
+{
+  "ID": "8a4f3e2d-5b6c-4d7e-8f9a-pe0102030405",
+  "ActionKeyword": "pe",
+  "Name": "pe Snippet Launcher",
+  "Description": "Search and copy pe snippets directly from Flow Launcher",
+  "Author": "Shin-R2un",
+  "Version": "0.1.0",
+  "Language": "python",
+  "Website": "https://github.com/Shin-R2un/pe-flow-plugin",
+  "ExecuteFileName": "main.py",
+  "IcoPath": "Images\\icon.png"
+}
